@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "dgSpecHash": "tAD9h8lVGB4=",
+  "success": true,
+  "projectFilePath": "/Users/admin/Desktop/RahulR/Selenium_C#/AmazonSeleniumFramework.csproj",
+  "expectedPackageFiles": [
+    "/Users/admin/.nuget/packages/coverlet.collector/6.0.2/coverlet.collector.6.0.2.nupkg.sha512",
+    "/Users/admin/.nuget/packages/extentreports/5.0.4/extentreports.5.0.4.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.aspnetcore.razor.language/3.1.0/microsoft.aspnetcore.razor.language.3.1.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.codeanalysis.analyzers/3.0.0/microsoft.codeanalysis.analyzers.3.0.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.codeanalysis.common/3.9.0/microsoft.codeanalysis.common.3.9.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.codeanalysis.csharp/3.9.0/microsoft.codeanalysis.csharp.3.9.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.codecoverage/17.11.1/microsoft.codecoverage.17.11.1.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.net.test.sdk/17.11.1/microsoft.net.test.sdk.17.11.1.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.netcore.platforms/5.0.0/microsoft.netcore.platforms.5.0.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.testplatform.objectmodel/17.11.1/microsoft.testplatform.objectmodel.17.11.1.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.testplatform.testhost/17.11.1/microsoft.testplatform.testhost.17.11.1.nupkg.sha512",
+    "/Users/admin/.nuget/packages/microsoft.win32.systemevents/5.0.0/microsoft.win32.systemevents.5.0.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/Users/admin/.nuget/packages/nunit/4.2.2/nunit.4.2.2.nupkg.sha512",
+    "/Users/admin/.nuget/packages/nunit.analyzers/4.3.0/nunit.analyzers.4.3.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/nunit3testadapter/4.6.0/nunit3testadapter.4.6.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/razorengine.netcore.nixfix/1.0.1/razorengine.netcore.nixfix.1.0.1.nupkg.sha512",
+    "/Users/admin/.nuget/packages/selenium.support/4.27.0/selenium.support.4.27.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/selenium.webdriver/4.27.0/selenium.webdriver.4.27.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/selenium.webdriver.chromedriver/131.0.6778.8500/selenium.webdriver.chromedriver.131.0.6778.8500.nupkg.sha512",
+    "/Users/admin/.nuget/packages/system.drawing.common/5.0.0/system.drawing.common.5.0.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/system.reactive/6.0.0/system.reactive.6.0.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/system.security.permissions/5.0.0/system.security.permissions.5.0.0.nupkg.sha512",
+    "/Users/admin/.nuget/packages/system.windows.extensions/5.0.0/system.windows.extensions.5.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1904",
+      "level": "Warning",
+      "message": "Package 'System.Drawing.Common' 5.0.0 has a known critical severity vulnerability, https://github.com/advisories/GHSA-rxg9-xrhp-64gj",
+      "projectPath": "/Users/admin/Desktop/RahulR/Selenium_C#/AmazonSeleniumFramework.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/admin/Desktop/RahulR/Selenium_C#/AmazonSeleniumFramework.csproj",
+      "libraryId": "System.Drawing.Common",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

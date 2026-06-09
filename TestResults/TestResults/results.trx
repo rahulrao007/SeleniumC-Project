@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="0ed878e6-ca4d-4b3b-9b45-9bb7656b722b" name="@admins-MacBook-Pro 2026-06-09 12:12:30" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-06-09T12:12:30.2436480+05:30" queuing="2026-06-09T12:12:30.2436480+05:30" start="2026-06-09T12:12:24.4958580+05:30" finish="2026-06-09T12:12:30.2479180+05:30" />
+  <TestSettings name="default" id="46b95fee-68c9-44c9-ba48-f375a68cd444">
+    <Deployment runDeploymentRoot="_admins-MacBook-Pro_2026-06-09_12_12_30" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="18efee1e-c9bc-4025-993c-43242d522e37" testId="ff6e4ac2-8666-3380-134e-6400fcf523cc" testName="AmazonLogin_WithValidEmail_ShouldNavigateToPasswordStep" computerName="admins-MacBook-Pro" duration="00:00:05.3054770" startTime="2026-06-09T12:12:24.8783720+05:30" endTime="2026-06-09T12:12:30.1810100+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="18efee1e-c9bc-4025-993c-43242d522e37">
+      <Output>
+        <StdOut>Step 1: Open Amazon URL - https://www.amazon.in/
+Step 2: Click on Sign in Link
+Step 3: Enter email for login - rahul010rao@gmail.com
+Step 4: Click on Continue button
+Step 5: Verify new user heading is displayed
+LoginWithEmail flow completed successfully</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="AmazonLogin_WithValidEmail_ShouldNavigateToPasswordStep" storage="/users/admin/desktop/rahulr/selenium_c#/bin/debug/net10.0/amazonseleniumframework.dll" id="ff6e4ac2-8666-3380-134e-6400fcf523cc">
+      <Execution id="18efee1e-c9bc-4025-993c-43242d522e37" />
+      <TestMethod codeBase="/Users/admin/Desktop/RahulR/Selenium_C#/bin/Debug/net10.0/AmazonSeleniumFramework.dll" adapterTypeName="executor://nunit3testexecutor/" className="AmazonSeleniumFramework.Tests.AmazonLoginTests" name="AmazonLogin_WithValidEmail_ShouldNavigateToPasswordStep" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="ff6e4ac2-8666-3380-134e-6400fcf523cc" executionId="18efee1e-c9bc-4025-993c-43242d522e37" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.6.0.0: Test execution started
+Running selected tests in /Users/admin/Desktop/RahulR/Selenium_C#/bin/Debug/net10.0/AmazonSeleniumFramework.dll
+   NUnit3TestExecutor discovered 1 of 1 NUnit test cases using Current Discovery mode, Non-Explicit run
+Starting ChromeDriver 148.0.7778.178 (d096af1c9e98c45c3596e59620622b1a049bfecb-refs/branch-heads/7778@{#3196}) on port 50303
+Only local connections are allowed.
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully on port 50303.
+Step 1: Open Amazon URL - https://www.amazon.in/
+Step 2: Click on Sign in Link
+Step 3: Enter email for login - rahul010rao@gmail.com
+Step 4: Click on Continue button
+Step 5: Verify new user heading is displayed
+LoginWithEmail flow completed successfully
+
+NUnit Adapter 4.6.0.0: Test execution complete
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
